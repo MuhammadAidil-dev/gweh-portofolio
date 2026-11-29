@@ -64,6 +64,33 @@ export const services = [
   },
 ] as const;
 
+export const pricingPackages = [
+  {
+    name: "Landing Page",
+    price: "Rp500.000",
+    description: "Satu halaman untuk memperkenalkan usaha atau promosi dan mengarahkan pengunjung ke WhatsApp. Dibuat dari template yang disesuaikan.",
+    features: ["1 halaman", "Template disesuaikan", "Tombol WhatsApp"],
+  },
+  {
+    name: "Website Bisnis",
+    price: "Mulai Rp1.799.000",
+    description: "Website profil usaha dengan beberapa halaman, seperti beranda, layanan, tentang, dan kontak. Perubahan isi dilakukan melalui saya.",
+    features: ["Hingga 5 halaman", "Tampilan responsif", "Perubahan isi melalui saya"],
+  },
+  {
+    name: "Website Bisnis + Admin",
+    price: "Mulai Rp3.499.000",
+    description: "Website bisnis dengan halaman admin. Klien bisa mengubah isi sendiri, tetapi tidak bisa mengubah desain atau membuat halaman baru.",
+    features: ["Hingga 5 halaman", "Ubah seluruh isi halaman", "Desain dan jumlah halaman tetap"],
+  },
+  {
+    name: "Aplikasi Web Bisnis",
+    price: "Mulai Rp5.000.000",
+    description: "Aplikasi untuk membantu satu alur kerja bisnis, misalnya mengelola stok, pesanan, atau penyewaan. Fitur akhir ditentukan setelah diskusi.",
+    features: ["1 alur kerja utama", "Login dan hak akses dasar", "Lingkup fitur dibahas bersama"],
+  },
+] as const;
+
 export const processSteps = [
   {
     number: "01",

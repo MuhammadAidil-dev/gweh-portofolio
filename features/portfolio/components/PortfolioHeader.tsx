@@ -3,6 +3,7 @@ import { PageContainer } from "./PageContainer";
 const navigation = [
   { label: "Proyek", href: "#karya" },
   { label: "Layanan", href: "#layanan" },
+  { label: "Harga", href: "#harga" },
   { label: "Profil", href: "#tentang" },
   { label: "Kontak", href: "#kontak" },
 ];

@@ -9,7 +9,7 @@ export function HeroSection() {
           <p className="hero-entry hero-entry-1 mb-[26px] font-[var(--font-mono)] text-xs uppercase tracking-[.075em]">
             Muhammad Aidil · Web Developer
           </p>
-          <h1 className="hero-entry hero-entry-2 max-w-[760px] font-[var(--font-display)] text-[clamp(54px,8.2vw,104px)] font-bold leading-[.93] tracking-[-.075em]">
+          <h1 className="hero-entry hero-entry-2 max-w-[760px] font-[var(--font-display)] text-[clamp(44px,8.2vw,104px)] font-bold leading-[.93] tracking-[-.075em]">
             Solusi digital <mark className="text-mark">tepat guna</mark>.
           </h1>
           <p className="hero-entry hero-entry-3 mt-[26px] max-w-[54ch] text-[clamp(17px,1.8vw,20px)] leading-relaxed">
@@ -32,7 +32,7 @@ export function HeroSection() {
         </div>
 
         <figure className="hero-visual relative isolate mx-auto w-full max-w-[350px] overflow-visible justify-self-start lg:justify-self-end">
-          <svg className="hero-circuit absolute -inset-x-[13%] -top-[7%] z-0 h-[103%] w-[126%] overflow-visible" viewBox="0 0 440 560" preserveAspectRatio="none" aria-hidden="true">
+          <svg className="hero-circuit absolute -inset-x-[13%] -top-[7%] z-0 h-[103%] w-[126%] overflow-visible max-sm:inset-x-0 max-sm:w-full" viewBox="0 0 440 560" preserveAspectRatio="none" aria-hidden="true">
             <path d="M8 126h74V82h104M258 112h92v54h82M7 402h96v-48h48M300 390h98v-68h36"></path>
             <circle cx="82" cy="126" r="4"></circle>
             <circle cx="350" cy="166" r="4"></circle>
@@ -53,10 +53,10 @@ export function HeroSection() {
               <span className="text-[#929083]">01</span><b className="text-[#8a6f00]">const</b><em className="not-italic"> app = {"{"}</em>
             </p>
             <p className="grid grid-cols-[20px_34px_1fr] gap-1 py-0.5 whitespace-nowrap text-[#596b78]">
-              <span className="text-[#929083]">02</span><span></span><em className="not-italic"> build: "web",</em>
+              <span className="text-[#929083]">02</span><span></span><em className="not-italic"> build: &quot;web&quot;,</em>
             </p>
             <p className="grid grid-cols-[20px_34px_1fr] gap-1 py-0.5 whitespace-nowrap text-[#596b78]">
-              <span className="text-[#929083]">03</span><span></span><em className="not-italic"> status: "ready"</em>
+              <span className="text-[#929083]">03</span><span></span><em className="not-italic"> status: &quot;ready&quot;</em>
             </p>
             <p className="grid grid-cols-[20px_34px_1fr] gap-1 py-0.5 whitespace-nowrap text-[#596b78]">
               <span className="text-[#929083]">04</span><em className="not-italic">{"};"}</em>

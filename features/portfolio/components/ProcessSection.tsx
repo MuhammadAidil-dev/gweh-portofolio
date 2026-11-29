@@ -7,7 +7,7 @@ export function ProcessSection() {
     <section className="py-[clamp(76px,10vw,136px)]" id="proses">
       <PageContainer>
         <SectionHeading
-          index="04 / Cara kerja"
+          index="05 / Cara kerja"
           title="Alur kerja yang jelas dari awal hingga serah terima."
           description="Setiap tahap punya tujuan dan hasil yang bisa ditinjau bersama."
         />

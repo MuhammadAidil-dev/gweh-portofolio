@@ -6,7 +6,7 @@ export function ProfileSection() {
   return (
     <section className="py-[clamp(76px,10vw,136px)]" id="tentang">
       <PageContainer>
-        <SectionHeading index="05 / Profil" title="Profil dan pengalaman." />
+        <SectionHeading index="06 / Profil" title="Profil dan pengalaman." />
         <div className="profile-editorial grid grid-cols-1 gap-[clamp(24px,5vw,64px)] border-t border-[var(--ink)] pt-6 lg:grid-cols-[minmax(0,.82fr)_minmax(0,1.18fr)]">
           <div data-reveal-item="" className="profile-intro relative flex min-h-[410px] flex-col justify-between overflow-hidden bg-[var(--accent)] p-[clamp(24px,4vw,42px)] max-md:min-h-[300px]">
             <span className="relative z-10 font-[var(--font-mono)] text-[11px] uppercase tracking-[.07em]">Profil / Pendekatan</span>

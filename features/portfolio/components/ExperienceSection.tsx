@@ -5,7 +5,7 @@ export function ExperienceSection() {
   return (
     <section className="py-[clamp(76px,10vw,136px)]" id="pengalaman">
       <PageContainer>
-        <SectionHeading index="06 / Pengalaman" title="Pengalaman dan kualifikasi." />
+        <SectionHeading index="07 / Pengalaman" title="Pengalaman dan kualifikasi." />
         <div className="border-y border-[var(--ink)]">
           <article data-reveal-item="" className="grid grid-cols-1 gap-2 border-b border-[var(--ink)] py-6 md:grid-cols-[minmax(145px,.5fr)_minmax(180px,.8fr)_minmax(0,1.2fr)] md:gap-7">
             <p className="font-[var(--font-mono)] text-sm uppercase tracking-[.055em] text-[#625f54]">

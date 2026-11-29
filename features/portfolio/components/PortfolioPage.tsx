@@ -3,6 +3,7 @@ import { ExperienceSection } from "./ExperienceSection";
 import { HeroSection } from "./HeroSection";
 import { PortfolioFooter } from "./PortfolioFooter";
 import { PortfolioHeader } from "./PortfolioHeader";
+import { PricingSection } from "./PricingSection";
 import { ProcessSection } from "./ProcessSection";
 import { ProfileSection } from "./ProfileSection";
 import { ProjectsSection } from "./ProjectsSection";
@@ -20,6 +21,7 @@ export function PortfolioPage() {
         <SkillsSection />
         <ProjectsSection />
         <ServicesSection />
+        <PricingSection />
         <ProcessSection />
         <ProfileSection />
         <ExperienceSection />

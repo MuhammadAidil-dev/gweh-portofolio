@@ -1,12 +1,5 @@
 import { PageContainer } from "./PageContainer";
-
-const navigation = [
-  { label: "Proyek", href: "#karya" },
-  { label: "Layanan", href: "#layanan" },
-  { label: "Harga", href: "#harga" },
-  { label: "Profil", href: "#tentang" },
-  { label: "Kontak", href: "#kontak" },
-];
+import { PortfolioNavigation } from "./PortfolioNavigation";
 
 export function PortfolioHeader() {
   return (
@@ -18,13 +11,7 @@ export function PortfolioHeader() {
         >
           MUHAMMAD AIDIL / PORTOFOLIO
         </a>
-        <nav aria-label="Navigasi utama" className="flex items-center gap-[clamp(16px,3vw,38px)] text-sm max-md:w-full max-md:justify-between max-md:gap-1 max-md:text-xs">
-          {navigation.map((item) => (
-            <a className="inline-flex min-h-11 items-center" href={item.href} key={item.href}>
-              {item.label}
-            </a>
-          ))}
-        </nav>
+        <PortfolioNavigation />
       </PageContainer>
     </header>
   );
